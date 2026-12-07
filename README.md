@@ -8,7 +8,7 @@
   Currently pursuing B.Tech in Computer Science & Engineering and open to SDE internships and collaborative builds.
 </p>
 <p align="center">
-  <a href="https://ayush-3945.github.io/AyushPortfolio" target="_blank"><img src="https://img.shields.io/badge/Portfolio-F5A623?logo=vercel&logoColor=000000" /></a>
+  <a href="https://ayush-portfolio-gamma-mocha.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-F5A623?logo=vercel&logoColor=000000" /></a>
   <a href="https://www.linkedin.com/in/ayush-kumar-pandey-a6880532b" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a>
   <a href="https://x.com/PandeyAyush2304" target="_blank"><img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white" /></a>
   <a href="mailto:ayushpandey23042006@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
