@@ -1,216 +1,97 @@
-<div align="center">
-
+<h1 align="center">Hi, I'm Ayush Pandey 👋</h1>
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=8A2BE2,4B0082,1A0B2E&text=AYUSH%20KUMAR%20PANDEY&fontSize=50&fontAlignY=40&animation=fadeIn&fontColor=ffffff&desc=Full-Stack%20MERN%20Developer%20%7C%20AI%20Systems%20%7C%20Competitive%20Programmer&descAlignY=62&descSize=18"/>
+  <b>B.Tech CSE Student</b><br>
+  <b>Full-Stack Developer</b> | <b>MERN Stack & AI Systems Engineer</b>
+</p>
+<p align="center">
+  I build full-stack web applications, offline-first PWAs, and practical AI-assisted tools while focusing on clean architecture and reliable user experiences.<br>
+  Currently pursuing B.Tech in Computer Science & Engineering and open to SDE internships and collaborative builds.
+</p>
+<p align="center">
+  <a href="https://ayush-3945.github.io/AyushPortfolio" target="_blank"><img src="https://img.shields.io/badge/Portfolio-F5A623?logo=vercel&logoColor=000000" /></a>
+  <a href="https://www.linkedin.com/in/ayush-kumar-pandey-a6880532b" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/PandeyAyush2304" target="_blank"><img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white" /></a>
+  <a href="mailto:ayushpandey23042006@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/ayush_pandey23/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black" /></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F2FE&center=true&vCenter=true&width=750&lines=Building+Production-Grade+MERN+Applications;Integrating+Google+Gemini+AI+Workflows;3-Star+CodeChef+Problem+Solver;Architecting+Scalable+Backend+Systems"/>
+---
 
-<br><br>
+## 💻 Tech Stack
 
+### Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+
+### Frontend
+![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2306B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+
+### Backend, AI & Database
+![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+### Tools & Deployment
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🔹 [CoalDarpan](https://github.com/ayush-3945/ai-smart-issue-routing) | [Live Demo](https://coaldarpan.vercel.app)
+**React, Node.js, Express, MongoDB, Socket.io, Tailwind CSS, Gemini, JWT, PWA**  
+Offline-first PWA that digitizes statutory compliance and hazard reporting for Indian coal mines. Gemini triages field reports, alerts reach the command center in real time over WebSockets, and access is role-based (JWT). Team project: built the AI triage, real-time alerts, offline sync, and auth.
+
+### 🔹 [Aptly.AI](https://github.com/ayush-3945/Aptly) | [Live Demo](https://aptly-zeta.vercel.app)
+**React 19, Node.js, Express, MongoDB, Gemini 2.5 Flash, JWT, CSS**  
+Applicant tracking system where Gemini 2.5 Flash scores resumes against jobs on skills, experience, domain, and education. Falls back to a keyword matcher and labels the result, alongside a recruiter Kanban pipeline and JD quality checks with inclusivity warnings.
+
+### 🔹 [Cartify](https://github.com/ayush-3945/cartify-mern) | [Live Demo](https://cartify-mern-ruddy.vercel.app)
+**React, Redux Toolkit, Node.js, Express, MongoDB, JWT, MUI**  
+Full-stack e-commerce platform with JWT authentication (HTTP-only cookies, OTP verification), product search and multi-attribute filters, Redux cart and wishlist, coupon codes, PDF invoices, and an admin dashboard with sales analytics across 520+ seeded demo products.
+
+### 🔹 [Developer Portfolio](https://github.com/ayush-3945/AyushPortfolio) | [Live Site](https://ayush-3945.github.io/AyushPortfolio)
+**React 19, Vite, Tailwind CSS, Framer Motion, GitHub REST API**  
+Interactive macOS-style portfolio featuring multi-window navigation, live terminal, `Ctrl+K` command palette, live GitHub commits and contribution heatmap, and an integrated AI assistant.
+
+---
+
+📊 GitHub Stats
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayush-kumar-pandey-a6880532b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://x.com/PandeyAyush2304" target="_blank">
-    <img src="https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="mailto:ayushpandey23042006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/u/ayush_pandey23/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-  &nbsp;
-  <a href="https://www.codechef.com/users/ayush_pandey23" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-  </a>
+  <img src="https://streak-stats.demolab.com?user=ayush-3945&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
+---
+
+## 📌 Tech Focus
+
+- **Full MERN Stack Development** (React, Redux Toolkit, Node.js, Express, MongoDB)
+- **Applied AI Workflows** (Google Gemini API integration & structured scoring)
+- **Real-Time & Offline-First Systems** (Socket.io, Progressive Web Apps)
+- **Authentication & REST API Design** (JWT, HTTP-only cookies, RBAC)
+- **Data Structures & Algorithms** (C++, Java)
+
+---
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ayush-3945&label=Profile%20Views&color=8A2BE2&style=flat-square"/>
-  <img src="https://img.shields.io/github/followers/ayush-3945?style=flat-square&color=8A2BE2"/>
-  <img src="https://img.shields.io/github/stars/ayush-3945?style=flat-square&color=8A2BE2"/>
+  <img src="https://komarev.com/ghpvc/?username=ayush-3945&color=blue" alt="Profile Views" />
 </p>
-
-</div>
-
----
-
-# 💫 Executive Summary
-
-<table>
-<tr>
-<td width="60%">
-
-```yaml
-Name: Ayush Kumar Pandey
-Domain: Full-Stack Engineering & AI Systems
-Specialization: 
-  - Scalable Node.js / Express Microservices
-  - React 19 Client Architectures
-  - Document Extraction & Vector AI Workflows
-
-Highlights:
-  - CodeChef 3-Star (400+ DSA Problems Solved)
-  - Former PR Head @ CodeChef Student Chapter
-  - IBM Enterprise Virtual Internship Alum
-
-Philosophy:
-  "Clean code, measurable system performance, 
-   and zero compromise on UX."
-```
-
-</td>
-<td width="40%" align="center">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" style="border-radius: 12px;"/>
-
-</td>
-</tr>
-</table>
-
----
-
-# 🚀 Featured Projects
-
-<div align="center">
-
-<table>
-
-<tr>
-
-<td width="50%">
-
-### ⛏️ CoalDarpan — Mining Safety & Compliance
-*Enterprise AI platform built for underground coal mining safety and DGMS compliance.*
-
-- ⚡ **Key Engineering:** Zero-network offline PWA sync, GPS pit geofencing (Haversine algorithm), and Gemini 1.5 automated emergency SOP triage.
-- 🛠️ **Stack:** React.js • Node.js • Socket.io • Gemini AI • MongoDB
-
-<br>
-
-<a href="https://github.com/ayush-3945/ai-smart-issue-routing">
-  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://coaldarpan.vercel.app">
-  <img src="https://img.shields.io/badge/Live_Demo-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%">
-
-### 🤖 AI Interview Agent — Mock Prep Platform
-*Real-time AI voice technical interviewer simulating role-specific technical rounds.*
-
-- ⚡ **Key Engineering:** Low-latency Web Speech API integration, multi-turn conversational memory, and automated interview report generation.
-- 🛠️ **Stack:** React.js • Google Gemini AI • Web Speech API • TailwindCSS
-
-<br>
-
-<a href="https://github.com/ayush-3945/AI-Interview-Agent">
-  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://interview-agent-lrak.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-
-### 📊 DevPulse — GitHub Intelligence Hub
-*Engineering analytics dashboard transforming commit streams into developer personality metrics.*
-
-- ⚡ **Key Engineering:** GitHub REST API telemetry, asynchronous data aggregation, dynamic contribution heatmaps with Recharts.
-- 🛠️ **Stack:** React.js • GitHub REST API • Gemini AI • Recharts
-
-<br>
-
-<a href="https://github.com/ayush-3945/DevPulse">
-  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://github.com/ayush-3945/DevPulse">
-  <img src="https://img.shields.io/badge/Live_Demo-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%">
-
-### 📝 Aptly — AI Applicant Tracking System (ATS)
-*Intelligent recruitment platform replacing blind keyword filters with semantic resume evaluation.*
-
-- ⚡ **Key Engineering:** Automated PDF text extraction (`pdf-parse`), structured JSON skill-gap analysis, Resend transactional notifications, and recruiter ATS Kanban pipeline.
-- 🛠️ **Stack:** React.js • Node.js • Gemini AI • MongoDB • Resend • Multer
-
-<br>
-
-<a href="https://github.com/ayush-3945/Aptly">
-  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://aptly-ai.vercel.app">
-  <img src="https://img.shields.io/badge/Live_Demo-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-</table>
-
-</div>
-
----
-
-# 🛠️ Technical Arsenal
-
-<div align="center">
-
-<h4>Core Languages</h4>
-<img src="https://skillicons.dev/icons?i=js,cpp,html,css&perline=8"/>
-
-<h4>Frontend Architecture</h4>
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite&perline=8"/>
-
-<h4>Backend, Database & AI</h4>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=8"/>
-
-<h4>DevOps, Tooling & Testing</h4>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,npm,vercel&perline=8"/>
-
-</div>
-
----
-
-# 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ayush-3945&theme=tokyonight&hide_border=true&ring=8A2BE2&fire=8A2BE2&currStreakLabel=8A2BE2" alt="GitHub Streak" />
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Let's Build Something Exceptional Together!
-Whether you're looking for a **Full-Stack Engineer**, **Backend Specialist**, or **Open-Source Collaborator**, my inbox is always open.
-
-<a href="mailto:ayushpandey23042006@gmail.com">
-  <img src="https://img.shields.io/badge/Get_In_Touch-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/ayush-kumar-pandey-a6880532b/" target="_blank">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
+<p align="center">
+  <i>Open to SDE internships and always up for building meaningful projects and hackathons!</i> 🚀
+</p>
